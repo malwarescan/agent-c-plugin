@@ -1,6 +1,8 @@
+<img src="https://raw.githubusercontent.com/malwarescan/agent-c-plugin/main/.github/banner.jpg" alt="Agent C for Claude" width="100%">
+
 # Agent C for Claude Code
 
-[Agent C](https://agentc.croutons.ai) finds what keeps a small business out of AI answers and writes the fix. This plugin lets Claude Code read those fixes and make them in your website's code. Nothing goes live: every change waits for you to review.
+[Agent C](https://agentc.croutons.ai/claude) finds what keeps a small business out of AI answers and writes the fix. This plugin lets Claude Code read those fixes and make them in your website's code. Nothing goes live: every change waits for you to review.
 
 ## Install
 
