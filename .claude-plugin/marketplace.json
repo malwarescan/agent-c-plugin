@@ -12,7 +12,7 @@
       "name": "agent-c",
       "source": "./plugins/agent-c",
       "description": "Agent C for Claude Code: see how often ChatGPT, Claude, Gemini and Perplexity name your business, then have Claude make Agent C's fixes in your website's code. Nothing goes live until you review it.",
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   ]
 }
